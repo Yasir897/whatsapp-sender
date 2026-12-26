@@ -24,3 +24,5 @@ python send.py
 > Note: `numbers.xlsx` and `PyWhatKit_DB.txt` are git-ignored so real phone
 > numbers are never published. Use responsibly and only message people who have
 > consented.
+
+<!-- updated: 2026-12-26 14:51:56 -->
