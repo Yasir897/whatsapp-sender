@@ -25,4 +25,4 @@ python send.py
 > numbers are never published. Use responsibly and only message people who have
 > consented.
 
-<!-- updated: 2027-01-02 15:24:04 -->
+<!-- updated: 2027-01-02 22:10:37 -->
